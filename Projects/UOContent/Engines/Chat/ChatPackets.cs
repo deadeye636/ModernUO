@@ -33,7 +33,9 @@ namespace Server.Engines.Chat
 
             if (!ChatSystem.Enabled)
             {
-                from.SendMessage("The chat system has been disabled.");
+                // CloseChatWindow is the protocol's own "no chat" answer: a client can hide its chat
+                // entry on it instead of matching a localized text line.
+                ChatSystem.SendCommandTo(from, ChatCommand.CloseChatWindow);
                 return;
             }
 
