@@ -17,7 +17,7 @@ namespace UOContent.Tests.Gumps;
 public class PropsGumpTextDefinitionTests : IDisposable
 {
     // Mirrors PropertiesGump.MaxEntriesPerPage, which is private.
-    private const int MaxEntriesPerPage = 15;
+    private const int MaxEntriesPerPage = 25;
 
     private readonly List<Item> _items = [];
     private readonly List<Mobile> _mobiles = [];

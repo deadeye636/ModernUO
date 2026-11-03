@@ -24,10 +24,10 @@ namespace Server.Gumps
 
     public class PropertiesGump : Gump
     {
-        private const int NameWidth = 107;
-        private const int ValueWidth = 128;
+        private const int NameWidth = 160;
+        private const int ValueWidth = 280;
 
-        private const int MaxEntriesPerPage = 15;
+        private const int MaxEntriesPerPage = 25;
 
         private const int TypeWidth = NameWidth + OffsetSize + ValueWidth;
 
