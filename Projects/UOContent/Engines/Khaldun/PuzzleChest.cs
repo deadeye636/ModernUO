@@ -600,7 +600,7 @@ namespace Server.Items
             {
                 builder.SetNoDispose();
 
-                builder.AddBackground(25, 0, 500, 410, 0x53);
+                builder.AddBackground(25, 0, 500, 410, 0xE10);
 
                 builder.AddImage(62, 20, 0x67);
 
@@ -804,7 +804,7 @@ namespace Server.Items
 
             protected override void BuildLayout(ref StaticGumpBuilder builder)
             {
-                builder.AddBackground(15, 250, 305, 163, 0x53);
+                builder.AddBackground(15, 250, 305, 163, 0xE10);
                 builder.AddBackground(28, 265, 280, 133, 0xBB8);
 
                 builder.AddHtmlLocalized(35, 271, 270, 24, 1018314); // Thou hast failed to solve the puzzle!

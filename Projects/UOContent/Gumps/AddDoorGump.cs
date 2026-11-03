@@ -110,7 +110,7 @@ public class AddDoorGump : DynamicGump
     private static void AddBlueBack(ref DynamicGumpBuilder builder, int width, int height)
     {
         builder.AddBackground(0, 0, width - 00, height - 00, 0xE10);
-        builder.AddBackground(8, 5, width - 16, height - 11, 0x053);
+        builder.AddBackground(8, 5, width - 16, height - 11, 0xE10);
         builder.AddImageTiled(15, 14, width - 29, height - 29, 0xE14);
         builder.AddAlphaRegion(15, 14, width - 29, height - 29);
     }
