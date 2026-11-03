@@ -347,7 +347,7 @@ public class AdvancedSearchGump : Gump
                     allDisplayedSelected = false;
                 }
 
-                AddImageTiled(235, 22 * i + 30, 386, 23, 0xBBC);
+                AddImageTiled(235, 22 * i + 30, 386, 23, 0xA40);
                 AddImageTiled(236, 22 * i + 31, 384, 21, 0xBBC);
 
                 if (entry.Entity is BaseSpawner)
