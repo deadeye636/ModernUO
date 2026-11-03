@@ -91,10 +91,11 @@ namespace Server.Engines.Quests
 
             builder.AddBackground(35, 10, 428, 380, 9390);
 
-            builder.AddHtmlLocalized(110, 60, 200, 20, 1049069, White); // <STRONG>Conversation Event</STRONG>
-
             builder.AddImageTiled(55, 40, 388, 323, 2624);
             builder.AddAlphaRegion(55, 40, 388, 323);
+
+            // The title lies on the panel and must come after it, or the tile covers it.
+            builder.AddHtmlLocalized(110, 60, 200, 20, 1049069, White); // <STRONG>Conversation Event</STRONG>
 
             builder.AddImageTiled(75, 90, 200, 1, 9107);
             builder.AddImage(75, 58, 9781);
