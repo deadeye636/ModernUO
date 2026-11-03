@@ -175,7 +175,7 @@ namespace Server.Gumps
                     {
                         if (m_Page > 0)
                         {
-                            from.SendGump(new PropertiesGump(from, m_Object, m_Stack, m_List, m_Page - 1));
+                            SendPropertiesGump(m_Page - 1);
                         }
 
                         break;
@@ -184,7 +184,7 @@ namespace Server.Gumps
                     {
                         if ((m_Page + 1) * MaxEntriesPerPage < m_List.Count)
                         {
-                            from.SendGump(new PropertiesGump(from, m_Object, m_Stack, m_List, m_Page + 1));
+                            SendPropertiesGump(m_Page + 1);
                         }
 
                         break;
@@ -304,7 +304,7 @@ namespace Server.Gumps
                         }
                         else if (IsType(type, OfSkills) && m_Object is Mobile mobile)
                         {
-                            from.SendGump(new PropertiesGump(from, mobile, m_Stack, m_List, m_Page));
+                            SendPropertiesGump();
                             from.SendGump(new SkillsGump(from, mobile));
                         }
                         // Must stay ahead of [PropertyObject]: TextDefinition carries that
@@ -315,11 +315,14 @@ namespace Server.Gumps
                         }
                         else if (HasAttribute(type, OfPropertyObject, true))
                         {
-                            from.SendGump(
-                                obj != null
-                                    ? new PropertiesGump(from, obj, m_Stack, new StackEntry(m_Object, prop))
-                                    : new PropertiesGump(from, m_Object, m_Stack, m_List, m_Page)
-                            );
+                            if (obj != null)
+                            {
+                                from.SendGump(new PropertiesGump(from, obj, m_Stack, new StackEntry(m_Object, prop)));
+                            }
+                            else
+                            {
+                                SendPropertiesGump();
+                            }
                         }
                         else if (IsType(type, OfString) || IsParsable(type))
                         {
@@ -331,8 +334,11 @@ namespace Server.Gumps
             }
         }
 
-        public virtual void SendPropertiesGump() =>
-            m_Mobile.SendGump(new PropertiesGump(m_Mobile, m_Object, m_Stack, m_List, m_Page));
+        public void SendPropertiesGump() => SendPropertiesGump(m_Page);
+
+        // Subclasses override this so paging and re-sends keep their own gump type.
+        protected virtual void SendPropertiesGump(int page) =>
+            m_Mobile.SendGump(new PropertiesGump(m_Mobile, m_Object, m_Stack, m_List, page));
 
         private static object[] GetObjects(Array a)
         {

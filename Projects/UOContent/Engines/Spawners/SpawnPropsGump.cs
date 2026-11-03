@@ -39,6 +39,9 @@ public class SpawnPropsGump : PropertiesGump
         nameof(BaseCreature.VirtualArmor)
     };
 
+    // Row set buttons use 3 + row; keep Apply clear of that range.
+    private const int ApplyButtonID = 1000;
+
     private List<object> _spawners;
 
     public SpawnPropsGump(Mobile mobile, object o, List<object> spawners) : base(mobile, o) => _spawners = spawners;
@@ -57,11 +60,11 @@ public class SpawnPropsGump : PropertiesGump
         base.Initialize(page);
         var totalHeight = TotalHeight - PropsConfig.ApplySize;
 
-        AddButton(BackWidth / 3, PropsConfig.BorderSize * 2 + totalHeight, 5204, 5205, 3);
+        AddButton(BackWidth / 3, PropsConfig.BorderSize * 2 + totalHeight, 5204, 5205, ApplyButtonID);
     }
 
-    public override void SendPropertiesGump() =>
-        m_Mobile.SendGump(new SpawnPropsGump(m_Mobile, m_Object, m_Stack, m_List, m_Page, _spawners));
+    protected override void SendPropertiesGump(int page) =>
+        m_Mobile.SendGump(new SpawnPropsGump(m_Mobile, m_Object, m_Stack, m_List, page, _spawners));
 
     public static object GetPropValue(object src, string propName) =>
         src.GetType().GetProperty(propName)?.GetValue(src, null);
@@ -83,7 +86,7 @@ public class SpawnPropsGump : PropertiesGump
                     base.OnResponse(state, info);
                     break;
                 }
-            case 3: // Apply
+            case ApplyButtonID:
                 {
                     using var propsBuilder = ValueStringBuilder.Create();
                     var first = true;
