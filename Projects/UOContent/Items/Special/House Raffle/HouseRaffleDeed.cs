@@ -117,21 +117,7 @@ public partial class HouseRaffleDeed : Item
         {
             builder.AddPage();
 
-            builder.AddImage(0, 0, 9380);
-            builder.AddImage(114, 0, 9381);
-            builder.AddImage(171, 0, 9382);
-            builder.AddImage(0, 140, 9383);
-            builder.AddImage(114, 140, 9384);
-            builder.AddImage(171, 140, 9385);
-            builder.AddImage(0, 182, 9383);
-            builder.AddImage(114, 182, 9384);
-            builder.AddImage(171, 182, 9385);
-            builder.AddImage(0, 224, 9383);
-            builder.AddImage(114, 224, 9384);
-            builder.AddImage(171, 224, 9385);
-            builder.AddImage(0, 266, 9386);
-            builder.AddImage(114, 266, 9387);
-            builder.AddImage(171, 266, 9388);
+            builder.AddBackground(0, 0, 285, 406, 9380);
 
             builder.AddHtmlLocalized(30, 48, 229, 20, 1150484, 200); // WRIT OF LEASE
             builder.AddHtml(28, 75, 231, 280, FormatDescription(_deed), background: false, scrollbar: true);

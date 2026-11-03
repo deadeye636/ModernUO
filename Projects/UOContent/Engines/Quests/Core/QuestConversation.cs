@@ -89,20 +89,9 @@ namespace Server.Engines.Quests
 
             builder.AddPage();
 
-            builder.AddImage(349, 10, 9392);
-            builder.AddImageTiled(349, 130, 100, 120, 9395);
-            builder.AddImageTiled(149, 10, 200, 140, 9391);
-            builder.AddImageTiled(149, 250, 200, 140, 9397);
-            builder.AddImage(349, 250, 9398);
-            builder.AddImage(35, 10, 9390);
-            builder.AddImageTiled(35, 150, 120, 100, 9393);
-            builder.AddImage(35, 250, 9396);
+            builder.AddBackground(35, 10, 428, 380, 9390);
 
             builder.AddHtmlLocalized(110, 60, 200, 20, 1049069, White); // <STRONG>Conversation Event</STRONG>
-
-            builder.AddImage(65, 14, 10102);
-            builder.AddImageTiled(81, 14, 349, 17, 10101);
-            builder.AddImage(426, 14, 10104);
 
             builder.AddImageTiled(55, 40, 388, 323, 2624);
             builder.AddAlphaRegion(55, 40, 388, 323);

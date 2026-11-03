@@ -209,14 +209,7 @@ namespace Server.Engines.Quests
 
             builder.AddPage();
 
-            builder.AddImage(0, 0, 3600);
-            builder.AddImageTiled(0, 14, 15, 375, 3603);
-            builder.AddImageTiled(380, 14, 14, 375, 3605);
-            builder.AddImage(0, 376, 3606);
-            builder.AddImageTiled(15, 376, 370, 16, 3607);
-            builder.AddImageTiled(15, 0, 370, 16, 3601);
-            builder.AddImage(380, 0, 3602);
-            builder.AddImage(380, 376, 3608);
+            builder.AddBackground(0, 0, 394, 391, 3600);
 
             builder.AddImageTiled(15, 15, 365, 365, 2624);
             builder.AddAlphaRegion(15, 15, 365, 365);

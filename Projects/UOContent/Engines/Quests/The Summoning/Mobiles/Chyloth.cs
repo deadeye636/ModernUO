@@ -258,15 +258,7 @@ public class ChylothPartyGump : StaticGump<ChylothPartyGump>
 
         builder.AddPage();
 
-        builder.AddImage(0, 0, 3600);
-
-        builder.AddImageTiled(0, 14, 15, 200, 3603);
-        builder.AddImageTiled(380, 14, 14, 200, 3605);
-        builder.AddImage(0, 201, 3606);
-        builder.AddImageTiled(15, 201, 370, 16, 3607);
-        builder.AddImageTiled(15, 0, 370, 16, 3601);
-        builder.AddImage(380, 0, 3602);
-        builder.AddImage(380, 201, 3608);
+        builder.AddBackground(0, 0, 394, 216, 3600);
         builder.AddImageTiled(15, 15, 365, 190, 2624);
 
         builder.AddRadio(30, 140, 9727, 9730, true, 1);

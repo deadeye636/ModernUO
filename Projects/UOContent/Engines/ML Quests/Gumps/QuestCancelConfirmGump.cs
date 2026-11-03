@@ -37,24 +37,8 @@ namespace Server.Engines.MLQuests.Gumps
 
             builder.AddPage();
 
-            builder.AddImageTiled(0, 0, 348, 262, 0xA8E);
+            builder.AddBackground(0, 0, 348, 262, 0xE10);
             builder.AddAlphaRegion(0, 0, 348, 262);
-
-            builder.AddImage(0, 15, 0x27A8);
-            builder.AddImageTiled(0, 30, 17, 200, 0x27A7);
-            builder.AddImage(0, 230, 0x27AA);
-
-            builder.AddImage(15, 0, 0x280C);
-            builder.AddImageTiled(30, 0, 300, 17, 0x280A);
-            builder.AddImage(315, 0, 0x280E);
-
-            builder.AddImage(15, 244, 0x280C);
-            builder.AddImageTiled(30, 244, 300, 17, 0x280A);
-            builder.AddImage(315, 244, 0x280E);
-
-            builder.AddImage(330, 15, 0x27A8);
-            builder.AddImageTiled(330, 30, 17, 200, 0x27A7);
-            builder.AddImage(330, 230, 0x27AA);
 
             builder.AddImage(333, 2, 0x2716);
             builder.AddImage(333, 248, 0x2716);
@@ -62,7 +46,7 @@ namespace Server.Engines.MLQuests.Gumps
             builder.AddImage(2, 2, 0x2716);
 
             builder.AddHtmlLocalized(25, 22, 200, 20, 1049000, 0x7D00); // Confirm Quest Cancellation
-            builder.AddImage(25, 40, 0xBBF);
+            builder.AddImageTiled(25, 40, 245, 4, 0x23C5);
 
             /*
              * This quest will give you valuable information, skills
