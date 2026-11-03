@@ -104,7 +104,7 @@ public class DDBoardGump : DynamicGump
 
         for (var i = 0; i < entries.Count; i += 1)
         {
-            builder.AddImageTiled(22, 58 + i * 75, 357, 70, 0x2430);
+            builder.AddImageTiled(22, 58 + i * 75, 357, 70, 0x0A40);
         }
 
         builder.AddAlphaRegion(16, 15, 369, height - 29);

@@ -54,7 +54,7 @@ namespace Server.Guilds
                 builder.AddHtml(233, 152, 320, 26, $"{f}");
             }
 
-            builder.AddImageTiled(65, 196, 480, 4, 0x238D);
+            builder.AddImageTiled(65, 196, 480, 4, 0x2393);
 
             var s = Guild.Charter.DefaultIfNullOrEmpty("The guild leader has not yet set the guild charter.");
 

@@ -60,7 +60,7 @@ namespace Server.Engines.MLQuests.Gumps
             builder.AddImage(425, 0, 0x28C9);
             builder.AddImage(90, 33, 0x232D);
             builder.AddHtmlLocalized(130, 45, 270, 16, _label, 0x7FFF);
-            builder.AddImageTiled(130, 65, 175, 1, 0x238D);
+            builder.AddImageTiled(130, 65, 175, 1, 0x2393);
 
             // Reset paging for subclass content
             _page = 0;

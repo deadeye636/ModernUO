@@ -132,8 +132,8 @@ public class HouseRaffleManagementGump : DynamicGump
         builder.AddButton(440, 73, 0xFA5, 0xFA7, (int)Buttons.SortByAddress);
         builder.AddHtml(474, 75, 120, 20, "Sort by address".Color(LabelColor));
 
-        builder.AddImageTiled(13, 99, 592, 242, 9264);
-        builder.AddImageTiled(14, 100, 590, 240, 9274);
+        builder.AddImageTiled(13, 99, 592, 242, 2624);
+        builder.AddImageTiled(14, 100, 590, 240, 3604);
         builder.AddAlphaRegion(14, 100, 590, 240);
 
         builder.AddHtml(14, 100, 590, 20, "Entries".Center(LabelColor));

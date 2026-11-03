@@ -31,9 +31,9 @@ public class SetSecureLevelGump : DynamicGump
 
         builder.AddBackground(0, 0, 220, 160 + offset, 5054);
 
-        builder.AddImageTiled(10, 10, 200, 20, 5124);
-        builder.AddImageTiled(10, 40, 200, 20, 5124);
-        builder.AddImageTiled(10, 70, 200, 80 + offset, 5124);
+        builder.AddImageTiled(10, 10, 200, 20, 2624);
+        builder.AddImageTiled(10, 40, 200, 20, 2624);
+        builder.AddImageTiled(10, 70, 200, 80 + offset, 2624);
 
         builder.AddAlphaRegion(10, 10, 200, 140);
 

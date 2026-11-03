@@ -224,12 +224,12 @@ namespace Server.Engines.Quests
 
             builder.AddHtmlLocalized(79, 106, 230, 20, 1049073, Blue); // Objective:
 
-            builder.AddImageTiled(68, 125, 120, 1, 9101);
+            builder.AddImageTiled(68, 125, 120, 1, 9107);
             builder.AddImage(65, 240, 2104);
 
             builder.AddHtmlLocalized(79, 237, 230, 20, 1049076, Blue); // Progress details:
 
-            builder.AddImageTiled(68, 255, 120, 1, 9101);
+            builder.AddImageTiled(68, 255, 120, 1, 9107);
             builder.AddButton(175, 355, 2313, 2312, 1);
 
             builder.AddImage(341, 15, 10450);

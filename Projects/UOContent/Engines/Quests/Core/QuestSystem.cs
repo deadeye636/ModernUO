@@ -637,7 +637,7 @@ namespace Server.Engines.Quests
 
             builder.AddImage(90, 33, 9005);
             builder.AddHtmlLocalized(130, 45, 270, 20, 1049010, BaseQuestGump.White); // Quest Offer
-            builder.AddImageTiled(130, 65, 175, 1, 9101);
+            builder.AddImageTiled(130, 65, 175, 1, 9107);
 
             builder.AddImage(140, 110, 1209);
             BaseQuestGump.AddHtmlObject(ref builder, 160, 108, 250, 20, _system.Name, BaseQuestGump.DarkGreen, false, false);

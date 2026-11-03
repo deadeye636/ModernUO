@@ -98,7 +98,7 @@ public class SheetMusicOfferGump : BaseQuestGump
 
         builder.AddImage(0, 0, 0x28C8);
 
-        builder.AddImageTiled(75, 90, 200, 1, 0x238D);
+        builder.AddImageTiled(75, 90, 200, 1, 0x2393);
         builder.AddImage(75, 58, 0x2635);
         builder.AddImage(380, 45, 0xDF);
 

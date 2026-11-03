@@ -87,7 +87,7 @@ namespace Server.Gumps
                 AddImageTiled(13, 223, 374, 78, 0xBBC);
                 AddTextEntry(15, 223, 372, 78, 0x480, 0, initialText);
 
-                AddImageTiled(265, 35, 142, 144, 5058);
+                AddImageTiled(265, 35, 142, 144, 0xA40);
 
                 AddImageTiled(266, 36, 140, 142, 0xA40);
                 AddAlphaRegion(266, 36, 140, 142);

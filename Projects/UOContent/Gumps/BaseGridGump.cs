@@ -154,7 +154,7 @@ namespace Server.Gumps
         {
             if (m_Offset != null)
             {
-                AddImageTiled(m_Offset.X, CurrentY, m_Offset.Width, EntryHeight, BackGumpID + 4);
+                AddImageTiled(m_Offset.X, CurrentY, m_Offset.Width, EntryHeight, OffsetGumpID);
             }
 
             AddNewLine();

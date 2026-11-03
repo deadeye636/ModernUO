@@ -246,7 +246,7 @@ namespace Server.Gumps
                     indentMaskY,
                     IndentWidth + OffsetSize,
                     group.Skills.Length * (EntryHeight + OffsetSize) - (i < m_Groups.Length - 1 ? OffsetSize : 0),
-                    BackGumpID + 4
+                    OffsetGumpID
                 );
             }
         }

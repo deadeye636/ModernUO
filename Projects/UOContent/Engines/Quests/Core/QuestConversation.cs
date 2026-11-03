@@ -96,7 +96,7 @@ namespace Server.Engines.Quests
             builder.AddImageTiled(55, 40, 388, 323, 2624);
             builder.AddAlphaRegion(55, 40, 388, 323);
 
-            builder.AddImageTiled(75, 90, 200, 1, 9101);
+            builder.AddImageTiled(75, 90, 200, 1, 9107);
             builder.AddImage(75, 58, 9781);
             builder.AddImage(380, 45, 223);
 
