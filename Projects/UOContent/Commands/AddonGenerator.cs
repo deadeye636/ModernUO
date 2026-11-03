@@ -401,7 +401,7 @@ public class AddonGenerator
             AddImageTiled(200, 175, 60, 1, 9304);
             AddTextEntry(200, 155, 60, 20, LabelHue, 3, _state.Max.ToString());
 
-            AddButton(20, 185, 4020, 4021, 0);
+            AddButton(20, 185, 4017, 4018, 0);
             AddLabel(55, 185, LabelHue, "Cancel");
 
             AddButton(155, 185, 4005, 4006, 1);
