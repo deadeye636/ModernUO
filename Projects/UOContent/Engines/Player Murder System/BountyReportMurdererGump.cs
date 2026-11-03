@@ -24,7 +24,7 @@ public class BountyReportMurdererGump : DynamicGump
         builder.SetNoClose();
         builder.SetNoResize();
 
-        builder.AddBackground(265, 205, 393, 270, 70000);
+        builder.AddBackground(265, 205, 393, 270, 0xBB8);
         builder.AddImage(265, 205, 1140);
 
         builder.AddPage();

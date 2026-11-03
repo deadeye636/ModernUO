@@ -45,13 +45,7 @@ public abstract class BaseVendorRentalGump : DynamicGump
 
         builder.AddPage();
 
-        builder.AddImage(0, 0, 0x1F40);
-        builder.AddImageTiled(20, 37, 300, 308, 0x1F42);
-        builder.AddImage(20, 325, 0x1F43);
-
-        builder.AddImage(35, 8, 0x39);
-        builder.AddImageTiled(65, 8, 257, 10, 0x3A);
-        builder.AddImage(290, 8, 0x3B);
+        builder.AddBackground(0, 0, 345, 359, 0x24A4);
 
         builder.AddImageTiled(70, 55, 230, 2, 0x23C5);
 
@@ -135,7 +129,7 @@ public abstract class BaseVendorRentalGump : DynamicGump
             }
         }
 
-        builder.AddImageTiled(30, 283, 257, 30, 0x5D);
+        builder.AddImageTiled(30, 283, 257, 30, 0xA40);
         builder.AddImage(285, 283, 0x5E);
         builder.AddImage(20, 288, 0x232C);
 

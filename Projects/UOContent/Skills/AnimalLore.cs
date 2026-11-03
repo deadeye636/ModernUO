@@ -94,11 +94,7 @@ namespace Server.SkillHandlers
 
             builder.AddPage(0);
 
-            builder.AddImage(100, 100, 2080);
-            builder.AddImage(118, 137, 2081);
-            builder.AddImage(118, 207, 2081);
-            builder.AddImage(118, 277, 2081);
-            builder.AddImage(118, 347, 2083);
+            builder.AddBackground(100, 100, 300, 281, 0xDAC);
 
             builder.AddHtml(147, 108, 210, 18, $"<center><i>{c.Name}</i></center>");
 

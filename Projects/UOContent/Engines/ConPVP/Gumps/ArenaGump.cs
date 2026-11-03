@@ -95,7 +95,7 @@ public class ArenaGump : DynamicGump
 
         for (var i = 1; i < list.Count; i += 2)
         {
-            builder.AddImageTiled(12, 32 + i * 31, 475 + 40, 30, 0x2430);
+            builder.AddImageTiled(12, 32 + i * 31, 475 + 40, 30, 0x0A40);
         }
 
         builder.AddAlphaRegion(10, 10, 479 + 40, height - 20);
@@ -272,7 +272,7 @@ public class ArenaGump : DynamicGump
     private void AddColumnHeader(ref DynamicGumpBuilder builder, int width, string name)
     {
         builder.AddBackground(_columnX, 12, width, 20, 0x242C);
-        builder.AddImageTiled(_columnX + 2, 14, width - 4, 16, 0x2430);
+        builder.AddImageTiled(_columnX + 2, 14, width - 4, 16, 0x0A40);
 
         if (name != null)
         {

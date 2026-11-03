@@ -217,7 +217,7 @@ public partial class WeaponEngravingTool : Item, IUsesRemaining, IRewardItem
             builder.AddHtmlLocalized(75, 95, 350, 145, 1076229, 0x0, true, true);
             builder.AddButton(125, 300, 0x81A, 0x81B, (int)Buttons.Okay);
             builder.AddButton(320, 300, 0x819, 0x818, (int)Buttons.Cancel);
-            builder.AddImageTiled(75, 245, 350, 40, 0xDB0);
+            builder.AddImageTiled(75, 245, 350, 40, 0xBBC);
             builder.AddImageTiled(76, 245, 350, 2, 0x23C5);
             builder.AddImageTiled(75, 245, 2, 40, 0x23C3);
             builder.AddImageTiled(75, 285, 350, 2, 0x23C5);

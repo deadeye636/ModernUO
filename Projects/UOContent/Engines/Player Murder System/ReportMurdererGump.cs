@@ -79,18 +79,9 @@ public class ReportMurdererGump : StaticGump<ReportMurdererGump>
         builder.SetNoClose();
         builder.SetNoResize();
 
-        builder.AddBackground(265, 205, 320, 290, 5054);
+        builder.AddBackground(225, 175, 400, 357, 0x2422);
 
         builder.AddPage();
-
-        builder.AddImageTiled(225, 175, 50, 45, 0xCE);  // Top left corner
-        builder.AddImageTiled(267, 175, 315, 44, 0xC9); // Top bar
-        builder.AddImageTiled(582, 175, 43, 45, 0xCF);  // Top right corner
-        builder.AddImageTiled(225, 219, 44, 270, 0xCA); // Left side
-        builder.AddImageTiled(582, 219, 44, 270, 0xCB); // Right side
-        builder.AddImageTiled(225, 489, 44, 43, 0xCC);  // Lower left corner
-        builder.AddImageTiled(267, 489, 315, 43, 0xE9); // Lower Bar
-        builder.AddImageTiled(582, 489, 43, 43, 0xCD);  // Lower right corner
 
         builder.AddPage(1);
 

@@ -188,7 +188,7 @@ public class RunebookGump : DynamicGump
             builder.AddHtmlLocalized(150 + half * 160, 115, 100, 18, 1011298); // Drop rune
 
             // Set as default button
-            var defButtonID = e != _book.Default ? 2361 : 2360;
+            var defButtonID = e != _book.Default ? 2360 : 2361;
 
             builder.AddButton(160 + half * 140, 20, defButtonID, defButtonID, 2 + index * 6 + 2);
             builder.AddHtmlLocalized(175 + half * 140, 15, 100, 18, 1011300); // Set default

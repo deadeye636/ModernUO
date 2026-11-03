@@ -331,7 +331,7 @@ public static class PropsLayoutExtensions
             int entryHeight = EntryHeight
         )
         {
-            gump.AddImageTiled(x - OffsetSize, y, totalWidth, entryHeight, BackGumpID + 4);
+            gump.AddImageTiled(x - OffsetSize, y, totalWidth, entryHeight, OffsetGumpID);
         }
     }
 }
@@ -671,7 +671,7 @@ public static class PropsLayoutBuilderExtensions
             int entryHeight = EntryHeight
         )
         {
-            builder.AddImageTiled(x - OffsetSize, y, totalWidth, entryHeight, BackGumpID + 4);
+            builder.AddImageTiled(x - OffsetSize, y, totalWidth, entryHeight, OffsetGumpID);
         }
     }
 }

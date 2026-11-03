@@ -188,7 +188,7 @@ public static class GridEntryExtensions
         }
 
         /// <summary>
-        /// Adds a blank line (BackGumpID + 4 background across full width).
+        /// Adds a blank line (OffsetGumpID background across full width).
         /// </summary>
         [MethodImpl(MethodImplOptions.AggressiveInlining)]
         public void AddEntryBlank(
@@ -196,7 +196,7 @@ public static class GridEntryExtensions
             in GridEntryStyle style
         )
         {
-            builder.AddImageTiled(cell, style.BackGumpID + 4);
+            builder.AddImageTiled(cell, style.OffsetGumpID);
         }
 
         /// <summary>

@@ -37,8 +37,8 @@ public class ElectionManagementGump : Gump
             AddButton(12, 73, 4005, 4007, 1);
             AddHtml(45, 75, 100, 20, "Drop Candidate".Color(LabelColor));
 
-            AddImageTiled(13, 99, 422, 242, 9264);
-            AddImageTiled(14, 100, 420, 240, 9274);
+            AddImageTiled(13, 99, 422, 242, 2624);
+            AddImageTiled(14, 100, 420, 240, 3604);
             AddAlphaRegion(14, 100, 420, 240);
 
             AddHtml(14, 100, 420, 20, "Voters".Center(LabelColor));
@@ -126,8 +126,8 @@ public class ElectionManagementGump : Gump
             AddHtml(45, 55, 100, 20, "Transition Time:".Color(LabelColor));
             AddHtml(145, 55, 100, 20, FormatTimeSpan(election.NextStateTime).Color(LabelColor));
 
-            AddImageTiled(13, 79, 262, 242, 9264);
-            AddImageTiled(14, 80, 260, 240, 9274);
+            AddImageTiled(13, 79, 262, 242, 2624);
+            AddImageTiled(14, 80, 260, 240, 3604);
             AddAlphaRegion(14, 80, 260, 240);
 
             AddHtml(14, 80, 260, 20, "Candidates".Center(LabelColor));

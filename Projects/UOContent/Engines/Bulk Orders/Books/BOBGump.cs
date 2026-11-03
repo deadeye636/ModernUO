@@ -77,20 +77,20 @@ public class BOBGump : DynamicGump
 
         if (canPrice)
         {
-            builder.AddImageTiled(573, 64, 24, 352, 200);
-            builder.AddImageTiled(493, 64, 78, 352, 1416);
+            builder.AddImageTiled(573, 64, 24, 352, 3604);
+            builder.AddImageTiled(493, 64, 78, 352, 2624);
         }
 
         if (canDrop)
         {
-            builder.AddImageTiled(24, 64, 32, 352, 1416);
+            builder.AddImageTiled(24, 64, 32, 352, 2624);
         }
 
-        builder.AddImageTiled(58, 64, 36, 352, 200);
-        builder.AddImageTiled(96, 64, 133, 352, 1416);
-        builder.AddImageTiled(231, 64, 80, 352, 200);
-        builder.AddImageTiled(313, 64, 100, 352, 1416);
-        builder.AddImageTiled(415, 64, 76, 352, 200);
+        builder.AddImageTiled(58, 64, 36, 352, 3604);
+        builder.AddImageTiled(96, 64, 133, 352, 2624);
+        builder.AddImageTiled(231, 64, 80, 352, 3604);
+        builder.AddImageTiled(313, 64, 100, 352, 2624);
+        builder.AddImageTiled(415, 64, 76, 352, 3604);
 
         for (var i = index; i < index + count && i >= 0 && i < List.Count; ++i)
         {

@@ -209,14 +209,7 @@ namespace Server.Engines.Quests
 
             builder.AddPage();
 
-            builder.AddImage(0, 0, 3600);
-            builder.AddImageTiled(0, 14, 15, 375, 3603);
-            builder.AddImageTiled(380, 14, 14, 375, 3605);
-            builder.AddImage(0, 376, 3606);
-            builder.AddImageTiled(15, 376, 370, 16, 3607);
-            builder.AddImageTiled(15, 0, 370, 16, 3601);
-            builder.AddImage(380, 0, 3602);
-            builder.AddImage(380, 376, 3608);
+            builder.AddBackground(0, 0, 394, 391, 3600);
 
             builder.AddImageTiled(15, 15, 365, 365, 2624);
             builder.AddAlphaRegion(15, 15, 365, 365);
@@ -231,12 +224,12 @@ namespace Server.Engines.Quests
 
             builder.AddHtmlLocalized(79, 106, 230, 20, 1049073, Blue); // Objective:
 
-            builder.AddImageTiled(68, 125, 120, 1, 9101);
+            builder.AddImageTiled(68, 125, 120, 1, 9107);
             builder.AddImage(65, 240, 2104);
 
             builder.AddHtmlLocalized(79, 237, 230, 20, 1049076, Blue); // Progress details:
 
-            builder.AddImageTiled(68, 255, 120, 1, 9101);
+            builder.AddImageTiled(68, 255, 120, 1, 9107);
             builder.AddButton(175, 355, 2313, 2312, 1);
 
             builder.AddImage(341, 15, 10450);

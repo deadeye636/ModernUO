@@ -60,7 +60,7 @@ namespace Server.Guilds
 
             builder.AddBackground(130, 75, 385, 30, 0xBB8);
             builder.AddTextEntry(135, 80, 375, 30, 0x481, 1, _filter);
-            builder.AddButton(520, 75, 0x867, 0x868, 5); // Filter Button
+            builder.AddButton(520, 75, 0xFA5, 0xFA7, 5); // Filter Button
 
             var width = 0;
             for (var i = 0; i < _fields.Length; i++)

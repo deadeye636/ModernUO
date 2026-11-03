@@ -53,12 +53,7 @@ public class RewardGump : DynamicGump
     {
         builder.AddPage();
 
-        builder.AddImage(0, 0, 0x1F40);
-        builder.AddImageTiled(20, 37, 300, 308, 0x1F42);
-        builder.AddImage(20, 325, 0x1F43);
-        builder.AddImage(35, 8, 0x39);
-        builder.AddImageTiled(65, 8, 257, 10, 0x3A);
-        builder.AddImage(290, 8, 0x3B);
+        builder.AddBackground(0, 0, 345, 359, 0x24A4);
         builder.AddImage(32, 33, 0x2635);
         builder.AddImageTiled(70, 55, 230, 2, 0x23C5);
 
@@ -177,20 +172,8 @@ public class RewardConfirmGump : DynamicGump
 
         builder.AddPage();
 
-        builder.AddImageTiled(0, 0, 348, 262, 0xA8E);
+        builder.AddBackground(0, 0, 348, 262, 0xE10);
         builder.AddAlphaRegion(0, 0, 348, 262);
-        builder.AddImage(0, 15, 0x27A8);
-        builder.AddImageTiled(0, 30, 17, 200, 0x27A7);
-        builder.AddImage(0, 230, 0x27AA);
-        builder.AddImage(15, 0, 0x280C);
-        builder.AddImageTiled(30, 0, 300, 17, 0x280A);
-        builder.AddImage(315, 0, 0x280E);
-        builder.AddImage(15, 244, 0x280C);
-        builder.AddImageTiled(30, 244, 300, 17, 0x280A);
-        builder.AddImage(315, 244, 0x280E);
-        builder.AddImage(330, 15, 0x27A8);
-        builder.AddImageTiled(330, 30, 17, 200, 0x27A7);
-        builder.AddImage(330, 230, 0x27AA);
         builder.AddImage(333, 2, 0x2716);
         builder.AddImage(333, 248, 0x2716);
         builder.AddImage(2, 248, 0x2716);
@@ -204,7 +187,7 @@ public class RewardConfirmGump : DynamicGump
         }
 
         builder.AddHtmlLocalized(25, 22, 200, 20, 1074974, 0x7D00); // Confirm Selection
-        builder.AddImage(25, 40, 0xBBF);
+        builder.AddImageTiled(25, 40, 245, 4, 0x23C5);
         builder.AddHtmlLocalized(25, 55, 300, 120, 1074975, 0x7FFF); // Are you sure you wish to select this?
         builder.AddRadio(25, 175, 0x25F8, 0x25FB, true, 1);
         builder.AddRadio(25, 210, 0x25F8, 0x25FB, false, 0);

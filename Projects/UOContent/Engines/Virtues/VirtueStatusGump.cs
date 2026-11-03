@@ -29,11 +29,7 @@ public class VirtueStatusGump : StaticGump<VirtueStatusGump>
     {
         builder.AddPage();
 
-        builder.AddImage(30, 40, 2080);
-        builder.AddImage(47, 77, 2081);
-        builder.AddImage(47, 147, 2081);
-        builder.AddImage(47, 217, 2081);
-        builder.AddImage(47, 267, 2083);
+        builder.AddBackground(30, 40, 300, 261, 0xDAC);
         builder.AddImage(70, 213, 2091);
 
         builder.AddPage(1);

@@ -201,7 +201,7 @@ public class SpawnerGump : Gump
         AddButton(90, 325 + offset, 0xFA2, 0xFA3, GetButtonID(1, 9));
         AddLabel(123, 325 + offset, 0x384, "Reset");
 
-        AddButton(90, 347 + offset, 0xFB4, 0xFB6, GetButtonID(1, 3));
+        AddButton(90, 347 + offset, 0xFB1, 0xFB3, GetButtonID(1, 3));
         AddLabel(123, 347 + offset, 0x384, "Bring Home");
 
         AddButton(90, 369 + offset, 0xFA8, 0xFAA, GetButtonID(1, 4));

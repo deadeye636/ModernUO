@@ -89,27 +89,16 @@ public class SheetMusicOfferGump : BaseQuestGump
 
         builder.AddPage();
 
-        builder.AddImage(349, 10, 0x24B0);
-        builder.AddImageTiled(349, 130, 100, 120, 0x24B3);
-        builder.AddImageTiled(149, 10, 200, 140, 0x24AF);
-        builder.AddImageTiled(149, 300, 200, 140, 0x24B5);
-        builder.AddImage(349, 300, 0x24B6);
-        builder.AddImage(35, 10, 0x24AE);
-        builder.AddImageTiled(35, 150, 120, 100, 0x24B1);
-        builder.AddImage(35, 300, 0x24B4);
+        builder.AddBackground(35, 10, 428, 430, 0x24AE);
 
         builder.AddHtmlLocalized(110, 60, 200, 20, 1049069, White); // <STRONG>Conversation Event</STRONG>
-
-        builder.AddImage(65, 14, 0x2776);
-        builder.AddImageTiled(81, 14, 349, 17, 0x2775);
-        builder.AddImage(426, 14, 0x2778);
 
         builder.AddImageTiled(50, 37, 400, 376, 0xA40);
         builder.AddAlphaRegion(50, 37, 400, 376);
 
         builder.AddImage(0, 0, 0x28C8);
 
-        builder.AddImageTiled(75, 90, 200, 1, 0x238D);
+        builder.AddImageTiled(75, 90, 200, 1, 0x2393);
         builder.AddImage(75, 58, 0x2635);
         builder.AddImage(380, 45, 0xDF);
 

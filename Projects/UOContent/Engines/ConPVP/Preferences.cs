@@ -214,7 +214,7 @@ namespace Server.Engines.ConPVP
 
             for (var i = 1; i < arenas.Count; i += 2)
             {
-                builder.AddImageTiled(12, 32 + i * 31, 475 + 40 - 365, 30, 0x2430);
+                builder.AddImageTiled(12, 32 + i * 31, 475 + 40 - 365, 30, 0x0A40);
             }
 
             builder.AddAlphaRegion(10, 10, 479 + 40 - 365, height - 20);
@@ -283,7 +283,7 @@ namespace Server.Engines.ConPVP
         private void AddColumnHeader(ref DynamicGumpBuilder builder, int width, string name)
         {
             builder.AddBackground(_columnX, 12, width, 20, 0x242C);
-            builder.AddImageTiled(_columnX + 2, 14, width - 4, 16, 0x2430);
+            builder.AddImageTiled(_columnX + 2, 14, width - 4, 16, 0x0A40);
 
             if (name != null)
             {

@@ -44,7 +44,7 @@ namespace Server.Gumps
 
             AddPage(0);
             AddBackground(0, 0, 320, 75 + m_ToTEras * 25, 9200);
-            AddImageTiled(25, 18, 270, 10, 9267);
+            AddImageTiled(25, 18, 270, 10, 9157);
             AddLabel(75, 5, 54, "Treasures of Tokuno Admin");
             AddLabel(10, 25, 54, "ToT Era");
             AddLabel(90, 25, 54, "Drop Era");

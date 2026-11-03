@@ -549,24 +549,8 @@ namespace Server.Engines.Quests
 
             builder.AddPage();
 
-            builder.AddImageTiled(0, 0, 348, 262, 2702);
+            builder.AddBackground(0, 0, 348, 262, 3600);
             builder.AddAlphaRegion(0, 0, 348, 262);
-
-            builder.AddImage(0, 15, 10152);
-            builder.AddImageTiled(0, 30, 17, 200, 10151);
-            builder.AddImage(0, 230, 10154);
-
-            builder.AddImage(15, 0, 10252);
-            builder.AddImageTiled(30, 0, 300, 17, 10250);
-            builder.AddImage(315, 0, 10254);
-
-            builder.AddImage(15, 244, 10252);
-            builder.AddImageTiled(30, 244, 300, 17, 10250);
-            builder.AddImage(315, 244, 10254);
-
-            builder.AddImage(330, 15, 10152);
-            builder.AddImageTiled(330, 30, 17, 200, 10151);
-            builder.AddImage(330, 230, 10154);
 
             builder.AddImage(333, 2, 10006);
             builder.AddImage(333, 248, 10006);
@@ -574,7 +558,7 @@ namespace Server.Engines.Quests
             builder.AddImage(2, 2, 10006);
 
             builder.AddHtmlLocalized(25, 22, 200, 20, 1049000, 32000); // Confirm Quest Cancellation
-            builder.AddImage(25, 40, 3007);
+            builder.AddImageTiled(25, 40, 245, 4, 9157);
 
             if (_system.IsTutorial)
             {
@@ -647,12 +631,13 @@ namespace Server.Engines.Quests
 
             builder.AddPage();
 
+            builder.AddBackground(34, 15, 425, 421, 3600);
             builder.AddImageTiled(50, 20, 400, 400, 2624);
             builder.AddAlphaRegion(50, 20, 400, 400);
 
             builder.AddImage(90, 33, 9005);
             builder.AddHtmlLocalized(130, 45, 270, 20, 1049010, BaseQuestGump.White); // Quest Offer
-            builder.AddImageTiled(130, 65, 175, 1, 9101);
+            builder.AddImageTiled(130, 65, 175, 1, 9107);
 
             builder.AddImage(140, 110, 1209);
             BaseQuestGump.AddHtmlObject(ref builder, 160, 108, 250, 20, _system.Name, BaseQuestGump.DarkGreen, false, false);
@@ -667,22 +652,14 @@ namespace Server.Engines.Quests
 
             builder.AddButton(340, 390, 247, 248, 1);
 
-            builder.AddImageTiled(50, 29, 30, 390, 10460);
-            builder.AddImageTiled(34, 140, 17, 279, 9263);
-
             builder.AddImage(48, 135, 10411);
             builder.AddImage(-16, 285, 10402);
             builder.AddImage(0, 10, 10421);
             builder.AddImage(25, 0, 10420);
 
-            builder.AddImageTiled(83, 15, 350, 15, 10250);
-
             builder.AddImage(34, 419, 10306);
             builder.AddImage(442, 419, 10304);
-            builder.AddImageTiled(51, 419, 392, 17, 10101);
 
-            builder.AddImageTiled(415, 29, 44, 390, 2605);
-            builder.AddImageTiled(415, 29, 30, 390, 10460);
             builder.AddImage(425, 0, 10441);
 
             builder.AddImage(370, 50, 1417);

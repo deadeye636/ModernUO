@@ -48,25 +48,19 @@ namespace Server.Engines.MLQuests.Gumps
 
             builder.AddPage();
 
-            builder.AddImageTiled(50, 20, 400, 460, 0x1404);
-            builder.AddImageTiled(50, 29, 30, 450, 0x28DC);
-            builder.AddImageTiled(34, 140, 17, 339, 0x242F);
+            builder.AddBackground(34, 15, 425, 481, 0xE10);
             builder.AddImage(48, 135, 0x28AB);
             builder.AddImage(-16, 285, 0x28A2);
             builder.AddImage(0, 10, 0x28B5);
             builder.AddImage(25, 0, 0x28B4);
-            builder.AddImageTiled(83, 15, 350, 15, 0x280A);
             builder.AddImage(34, 479, 0x2842);
             builder.AddImage(442, 479, 0x2840);
-            builder.AddImageTiled(51, 479, 392, 17, 0x2775);
-            builder.AddImageTiled(415, 29, 44, 450, 0xA2D);
-            builder.AddImageTiled(415, 29, 30, 450, 0x28DC);
             builder.AddImage(370, 50, 0x589);
             builder.AddImage(379, 60, 0x15A9);
             builder.AddImage(425, 0, 0x28C9);
             builder.AddImage(90, 33, 0x232D);
             builder.AddHtmlLocalized(130, 45, 270, 16, _label, 0x7FFF);
-            builder.AddImageTiled(130, 65, 175, 1, 0x238D);
+            builder.AddImageTiled(130, 65, 175, 1, 0x2393);
 
             // Reset paging for subclass content
             _page = 0;

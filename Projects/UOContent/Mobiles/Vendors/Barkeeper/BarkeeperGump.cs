@@ -60,20 +60,7 @@ abstract file class BarkeeperGump<T> : StaticGump<T> where T : BarkeeperGump<T>
     {
         builder.AddPage();
 
-        builder.AddBackground(30, 40, 585, 410, 5054);
-
-        builder.AddImage(30, 40, 9251);
-        builder.AddImage(180, 40, 9251);
-        builder.AddImage(30, 40, 9253);
-        builder.AddImage(30, 130, 9253);
-        builder.AddImage(598, 40, 9255);
-        builder.AddImage(598, 130, 9255);
-        builder.AddImage(30, 433, 9257);
-        builder.AddImage(180, 433, 9257);
-        builder.AddImage(30, 40, 9250);
-        builder.AddImage(598, 40, 9252);
-        builder.AddImage(598, 433, 9258);
-        builder.AddImage(30, 433, 9256);
+        builder.AddBackground(30, 40, 585, 410, 9250);
 
         builder.AddItem(30, 40, 6816);
         builder.AddItem(30, 125, 6817);
