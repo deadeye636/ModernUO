@@ -693,7 +693,7 @@ public class AmbienceProtocolTests : IDisposable
         { "version 2", HelloPacket(version: 2) },
         { "version 0", HelloPacket(version: 0) },
         { "no capability", HelloPacket(capabilities: 0) },
-        { "only unknown capabilities", HelloPacket(capabilities: 0xFFFFFFF8) }
+        { "only unknown capabilities", HelloPacket(capabilities: 0xFFFFFFF0) }
     };
 
     [Theory]

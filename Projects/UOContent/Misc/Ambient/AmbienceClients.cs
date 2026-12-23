@@ -41,7 +41,8 @@ public sealed class AmbienceClientState
 
 /// <summary>
 /// The ambience subcommands of 0xBF: 0xE0 (client announces support, client -> server) and 0xE1 (preset, server
-/// -> client). Only sessions that announced get 0xE1.
+/// -> client). Only sessions that announced an ambience capability get 0xE1. 0xE0 also carries capabilities of other
+/// features; those are handed on and never create an ambience session.
 /// </summary>
 public static class AmbienceClients
 {
@@ -54,7 +55,10 @@ public static class AmbienceClients
     public const uint CapabilityLightMood = 0x1;
     public const uint CapabilityHeightFog = 0x2;
     public const uint CapabilityShadows = 0x4;
-    public const uint KnownCapabilities = CapabilityLightMood | CapabilityHeightFog | CapabilityShadows;
+    public const uint CapabilityCharacterBonuses = 0x8;
+
+    public const uint AmbienceCapabilities = CapabilityLightMood | CapabilityHeightFog | CapabilityShadows;
+    public const uint KnownCapabilities = AmbienceCapabilities | CapabilityCharacterBonuses;
 
     public const int HelloLength = 12;
     public const int PresetLength = 12;
@@ -99,7 +103,7 @@ public static class AmbienceClients
             return;
         }
 
-        if (_clients.ContainsKey(state))
+        if (_clients.ContainsKey(state) || CharacterBonuses.IsAnnounced(state))
         {
             return;
         }
@@ -112,6 +116,20 @@ public static class AmbienceClients
         }
 
         var presetTable = reader.ReadUInt16();
+
+        if ((capabilities & AmbienceCapabilities) != 0)
+        {
+            AnnounceAmbience(state, capabilities, presetTable);
+        }
+
+        if ((capabilities & CapabilityCharacterBonuses) != 0)
+        {
+            CharacterBonuses.OnAnnounced(state);
+        }
+    }
+
+    private static void AnnounceAmbience(NetState state, uint capabilities, ushort presetTable)
+    {
         var clientState = new AmbienceClientState(capabilities, presetTable, Core.TickCount);
         _clients[state] = clientState;
 
