@@ -23,6 +23,7 @@ using Server.Factions;
 using Server.Guilds;
 using Server.Gumps;
 using Server.Items;
+using Server.Logging;
 using Server.Misc;
 using Server.Movement;
 using Server.Multis;
@@ -99,6 +100,8 @@ namespace Server.Mobiles
 
     public partial class PlayerMobile : Mobile, IHonorTarget, IHasSteps
     {
+        private static readonly ILogger logger = LogFactory.GetLogger(typeof(PlayerMobile));
+
         private static bool m_NoRecursion;
 
         private static readonly Point3D[] m_TrammelDeathDestinations =
@@ -537,6 +540,12 @@ namespace Server.Mobiles
         [CommandProperty(AccessLevel.GameMaster)]
         public SkillName AcceleratedSkill { get; set; }
 
+        /// <summary>The most hit points increase that counts towards <see cref="HitsMax"/>; 0 for no cap.</summary>
+        public int HitsIncreaseCap => Core.ML && AccessLevel <= AccessLevel.Player ? 25 : 0;
+
+        /// <summary>Set while this character's client has announced support for the bonus packet.</summary>
+        internal CharacterBonusSession BonusSession { get; set; }
+
         [CommandProperty(AccessLevel.GameMaster)]
         public override int HitsMax
         {
@@ -550,9 +559,11 @@ namespace Server.Mobiles
                     strBase = Str; // this.Str already includes GetStatOffset/str
                     strOffs = AosAttributes.GetValue(this, AosAttribute.BonusHits);
 
-                    if (Core.ML && strOffs > 25 && AccessLevel <= AccessLevel.Player)
+                    var cap = HitsIncreaseCap;
+
+                    if (cap > 0 && strOffs > cap)
                     {
-                        strOffs = 25;
+                        strOffs = cap;
                     }
 
                     if (AnimalForm.UnderTransformation(this, typeof(BakeKitsune)) ||
@@ -1147,6 +1158,7 @@ namespace Server.Mobiles
         {
             m_LastGlobalLight = -1;
             m_LastPersonalLight = -1;
+            BonusSession = null;
         }
 
         public override void ComputeBaseLightLevels(out int global, out int personal)
@@ -1499,7 +1511,7 @@ namespace Server.Mobiles
             }
             catch (Exception e)
             {
-                Console.WriteLine(e);
+                logger.Error(e, "Equipment validation failed for {Mobile}", this);
             }
             finally
             {
@@ -1510,11 +1522,18 @@ namespace Server.Mobiles
         public override void Delta(MobileDelta flag)
         {
             base.Delta(flag);
+            CharacterBonuses.OnDelta(this, flag);
 
             if ((flag & MobileDelta.Stat) != 0)
             {
                 ValidateEquipment();
             }
+        }
+
+        public override void ProcessDelta()
+        {
+            base.ProcessDelta();
+            CharacterBonuses.Update(this);
         }
 
         private static void OnLogout(Mobile m)
@@ -1679,6 +1698,7 @@ namespace Server.Mobiles
         public override void OnItemAdded(Item item)
         {
             base.OnItemAdded(item);
+            CharacterBonuses.OnEquipmentChanged(this);
 
             if (item is BaseArmor or BaseWeapon)
             {
@@ -1694,6 +1714,7 @@ namespace Server.Mobiles
         public override void OnItemRemoved(Item item)
         {
             base.OnItemRemoved(item);
+            CharacterBonuses.OnEquipmentChanged(this);
 
             if (item is BaseArmor or BaseWeapon)
             {
